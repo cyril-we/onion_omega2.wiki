@@ -21,16 +21,41 @@ To create a customized configuration
 
 `make menuconfig`
 
+Then you have to select the right target. The Onion Omega2 processor is a **Mediatek MT7688**.
+After that, you can find the Onion Omega2 as a target option.
+Then, you can choose which packages you want or not in your OS.
+
 ## Building the OS
+
+Use the following command :
+
 `make V=s`
 
 You can add a `-j<number>`at the end to specify the number of jobs (commands) to run simultaneously. If there is more than one -j option, the last one is effective. If the -j option is given without an argument,make will not limit the number of jobs that can run simultaneously.
 
 ## Connecting to the Omega2
+By default, the Omega2 creates a Wifi access point you can access with your computer.
+The default password is **12345678**.
+Once your connected to the Omega2's wifi, you can use **scp** to transfert the .bin file you just created.
+
+Onion Omega2 default root password is **onioneer** .
+ 
+You can also connect to the Omega2 via USB cable with this command:
+
+`screen /dev/ttyUSB0`
 
 
 ## Upgrading the Operating System
-`# sysupgrade openwrt-ar71xx-generic-onion-omega-squashfs-factory.bin`
+Go to the folder where you sent your custom .bin file and run 
+
+`sysupgrade <name_of_file>.bin`
+
+This will upgrade the system's OS.
+
+Then run `reboot now`in order to reboot the Omega2 and use your OS.
+
+
+### Useful links
 
 wiki.onion.io
 
@@ -49,8 +74,6 @@ https://docs.onion.io/omega2-docs/the-omega-and-wireless-connectivity.html
 https://docs.onion.io/omega2-docs/first-time-setup-command-line.html
 
 others
-
-https://doc.ubuntu-fr.org/minicom
 
 http://www.brendangrainger.com/entries/13
 
