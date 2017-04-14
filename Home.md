@@ -6,10 +6,10 @@ This wiki is for people who want to build and install their own Linux Operating 
 
 ## Who made this ?
 
-*https://github.com/cyril-we
-*https://github.com/Marsonge
-*https://github.com/whistleauk
-*https://github.com/Submoon
+-https://github.com/Submoon
+-https://github.com/Marsonge
+-https://github.com/whistleauk
+-https://github.com/cyril-we
 
 ## Note
 You need a Linux-based OS on your computer for the following instructions.
