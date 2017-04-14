@@ -14,13 +14,16 @@ Here you can find the latest version of LEDE, download it and unzip it in your c
 
 ## Configuration
 To create a default configuration
+
 `make defconfig`
 
 To create a customized configuration
+
 `make menuconfig`
 
 ## Building the OS
 `make V=s`
+
 You can add a `-j<number>`at the end to specify the number of jobs (commands) to run simultaneously. If there is more than one -j option, the last one is effective. If the -j option is given without an argument,make will not limit the number of jobs that can run simultaneously.
 
 ## Connecting to the Omega2
