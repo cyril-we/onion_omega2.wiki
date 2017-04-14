@@ -5,6 +5,7 @@ The Onion Omega2 comes with a pre-installed Operating System based on OpenWRT.
 This wiki is for people who want to build and install their own Linux Operating System into an Omega2.
 
 ## Who made this ?
+
 *https://github.com/cyril-we
 *https://github.com/Marsonge
 *https://github.com/whistleauk
