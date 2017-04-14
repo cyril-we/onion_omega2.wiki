@@ -1,4 +1,4 @@
-omega2
+# Installing a custom LEDE OS on the Onion Omega2
 
 wiki.onion.io
 
