@@ -53,7 +53,9 @@ You can also connect to the Omega2 via USB cable with this command:
 
 `screen /dev/ttyUSB0`
 
-**Note : after upgrading ths OS, the wifi access point needs to be relaunched. Network configuration file also has to be modified.** 
+**Note : after upgrading ths OS, the wifi access point needs to be relaunched. Network configuration file also has to be modified.**
+
+The *wireless* file need to have *option disabled '0'* for every config so the wifi access point will work again. 
 
 ## Step 5 : Upgrading the Operating System
 Go to the folder where you sent your custom .bin file and run 
